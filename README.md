@@ -1,36 +1,32 @@
-# 🏥 CareNear AI ✨🌸
+# CareNear AI
 
-![Python](https://img.shields.io/badge/Python-F472B6?style=for-the-badge&logo=python&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-C084FC?style=for-the-badge&logo=googlecolab&logoColor=white)
-![AI Healthcare](https://img.shields.io/badge/CareNear-Healthcare%20AI-FB7185?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter%20%2F%20Colab-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-> *"Bestie, stop panicking on Dr. Google at 2 AM—let CareNear AI point you to the right specialist & nearby clinic!"* 🩺✨
+A location-aware healthcare navigation platform built in Python for Google Colab and Jupyter environments, providing area geocoding, symptom-based specialty recommendations, and nearby medical facility discovery.
 
-<p align="center">
-  <img src="https://media.giphy.com/media/H62NM1ab7wzMXURdoi/giphy.gif" width="260" alt="CareNear AI meme" />
-</p>
+## Overview
 
----
+`CareNear_AI.py` combines interactive `ipywidgets` controls with HTTP geocoding and facility lookup to help users identify relevant medical specialties from symptoms and locate nearby clinics or hospitals for any specified area.
 
-## 🌸 About This Project
+## Key Features
 
-**CareNear AI** (`CareNear_AI.py`) is my Python & Google Colab healthcare navigation assistant designed to make finding nearby medical care feel calm, clear, and effortless. It combines **any-area geocoding**, **symptom-to-specialty guidance**, and **nearby clinic/hospital discovery** inside a friendly interactive `ipywidgets` interface. ✨
+- **Area Geocoding:** Resolves user-provided locations, neighborhoods, or cities into geographic coordinates.
+- **Symptom-to-Specialty Mapping:** Recommends appropriate medical specialties based on user-entered symptoms.
+- **Nearby Facility Search:** Displays nearby hospitals and clinics using formatted HTML result cards.
+- **Interactive Notebook UI:** Built with `ipywidgets`, `requests`, and `IPython.display`.
 
-## ✨ Key Features
+## Repository Structure
 
-- 📍 **Any-Area Geocoding** — Type any neighborhood, city, or landmark to locate care nearby.
-- 🩺 **Symptom-Based Specialty Matching** — Helps guide you to the right type of doctor for your symptoms.
-- 🏥 **Nearby Facility Cards** — Displays local hospitals and clinics in clean, easy-to-read cards.
-- 🌸 **Interactive Colab UI** — Built with `ipywidgets`, `requests`, and `IPython.display`.
+- `CareNear_AI.py` — Main Python / Colab application script
+- `Screenshot_20260815-083816.png` — Application UI screenshot
+- `Screenshot_20260815-083827.png` — Application UI screenshot
+- `Screenshot_20260815-083833.png` — Application UI screenshot
 
-## 📁 Files Inside
-
-- `CareNear_AI.py` — Main Python / Colab script
-- `Screenshot_20260815-083816.png`, `Screenshot_20260815-083827.png`, `Screenshot_20260815-083833.png` — App UI screenshots
-
-## ▶️ How to Run
+## Getting Started
 
 ```bash
 pip install requests ipywidgets
 ```
-Open `CareNear_AI.py` in Google Colab or Jupyter Notebook and run it to launch CareNear AI! ✨
+
+Open `CareNear_AI.py` in Google Colab or Jupyter Notebook and execute the cells to launch the interactive interface.
