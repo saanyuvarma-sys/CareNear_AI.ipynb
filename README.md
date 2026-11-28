@@ -7,7 +7,7 @@
 > *"Bestie, stop panicking on Dr. Google at 2 AM—let CareNear AI point you to the right specialist & nearby clinic!"* 🩺💖
 
 <p align="center">
-  <img src="https://api.memegen.link/images/drake/Panicking_on_Google_at_2_AM/Using_CareNear_AI_to_find_doctors.png" width="260" alt="CareNear AI meme" />
+  <img src="https://media.giphy.com/media/H62NM1ab7wzMXURdoi/giphy.gif" width="260" alt="CareNear AI meme" />
 </p>
 
 ---
