@@ -7,7 +7,7 @@
 > *"When you ask Dr. Google about a headache and it tells you to write your will—so you build CareNear AI instead."* 😅🩺
 
 <p align="center">
-  <img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="320" alt="Smart cat coding" />
+  <img src="https://api.memegen.link/images/drake/Searching_symptoms_on_Google/Using_CareNear_AI_to_find_specialists.png" width="320" alt="Smart cat coding" />
 </p>
 
 ---
