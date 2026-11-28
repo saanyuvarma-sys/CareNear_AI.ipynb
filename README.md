@@ -1,5 +1,8 @@
 # 🏥 CareNear AI 🌠
 
+![Last Commit](https://img.shields.io/github/last-commit/saanyuvarma-sys/=for-the-badge&color=0369A1)
+![Repo Size](https://img.shields.io/github/repo-size/saanyuvarma-sys/=for-the-badge&color=1E293B)
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter%20%2F%20Colab-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
