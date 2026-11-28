@@ -1,4 +1,4 @@
-# CareNear AI
+# 🏥 CareNear AI
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter%20%2F%20Colab-F37626?style=flat-square&logo=jupyter&logoColor=white)
@@ -30,3 +30,7 @@ pip install requests ipywidgets
 ```
 
 Open `CareNear_AI.py` in Google Colab or Jupyter Notebook and execute the cells to launch the interactive interface.
+
+<p align="center">
+  <img src="https://media.giphy.com/media/iIqmM5tTjmpOB9mpbn/giphy.gif" width="260" alt="CareNear_AI.ipynb preview" />
+</p>
