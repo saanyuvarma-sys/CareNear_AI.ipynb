@@ -1,7 +1,7 @@
-# 🏥 CareNear AI
+# 🏥 CareNear AI 🌠
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter%20%2F%20Colab-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter%20%2F%20Colab-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 A location-aware healthcare navigation platform built in Python for Google Colab and Jupyter environments, providing area geocoding, symptom-based specialty recommendations, and nearby medical facility discovery.
 
@@ -31,6 +31,8 @@ pip install requests ipywidgets
 
 Open `CareNear_AI.py` in Google Colab or Jupyter Notebook and execute the cells to launch the interactive interface.
 
+---
+
 <p align="center">
-  <img src="https://media.giphy.com/media/iIqmM5tTjmpOB9mpbn/giphy.gif" width="220" alt="CareNear_AI.ipynb preview" />
+  <img src="https://media.giphy.com/media/iIqmM5tTjmpOB9mpbn/giphy.gif" width="240" alt="CareNear_AI.ipynb preview" />
 </p>
